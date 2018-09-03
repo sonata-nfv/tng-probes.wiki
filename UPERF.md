@@ -7,7 +7,7 @@ The UPERF probe is based on the uperf network performance tool. A test for bandw
 * uperfstart.php and uperfdone.php are the files that implement the API that is used to communicate with the uperf probe.
 * mg-agentUPERF.py is used to apply the SDN rules in the OpenStack in order to perform traffic steering to the network service under test.
 
-##System Input
+## System Input
 To invoke a test a REST HTTP POST request at 10.100.33.119/uperfstart.php is needed. This can be done easily by CURL or POSTMAN. The body of the POST request must be JSON and have the following format as the example: {"ingressIP":"10.0.0.100", "egressIP":"10.0.0.131", "testBandwidth":"1", "testTime":"10", "testID":"mytestid17", "placeholder1":"0", "placeholder2":"0", "testType":"simple"}
 
 *  ingressIP: ingress IP endpoint of the service under test
